@@ -12,6 +12,11 @@ This project documents an **Active Directory Domain Services (AD DS)** lab built
 
 ## Step-by-Step Build Guide
 
+### 0. Download the following files
+1. Download [Oracle VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+2. Download [Download Windows 11 Disk Image (ISO) for x64 devices](https://www.microsoft.com/en-us/software-download/windows11)
+3. Download [Windows Server 2022](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2022) 
+
 ### 1. VirtualBox & Guest Additions Setup
 1. Install **Oracle VirtualBox** and the **Oracle VirtualBox Extension Pack**.
 2. Create a new VM named `Windows 11` using the `windows 11_client_x64` ISO, assign **6,000 MB** RAM and **4 CPUs**, set up the local account credentials, and finish creation.
