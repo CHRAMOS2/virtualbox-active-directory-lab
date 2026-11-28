@@ -77,7 +77,7 @@ This project demonstrates the design, deployment, and configuration of an on-pre
 
 ---
 
-## Opening Active Directory and Creating Oraganization Units (folder)
+## Opening Active Directory and Creating Organization Units (folder)
 
 1. In Server Manager, go to `Tools -> Active Directory Users and Computers`.
 2. Start and boot the Windows 11 VM.
