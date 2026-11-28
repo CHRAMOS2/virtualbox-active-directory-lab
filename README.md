@@ -51,7 +51,8 @@ This project demonstrates the design, deployment, and configuration of an on-pre
 
 ### Configure IP Address & Subnet
 
-1. Inside Oracle VirtualBox Manager, navigate to `File -> Tools -> Network -> DHCP Server`.
+1. Inside Oracle VirtualBox Manager, navigate to `File -> Tools -> Network -> DHCP Server`. <img width="1913" height="1026" alt="image" src="https://github.com/user-attachments/assets/98ae325f-19a9-4bcd-933f-9375f199d207" />
+
 2. Select an IP address lower than the lower bound (must be out of the DHCP scope).  
    *Example: Change `192.168.56.101` to `192.168.56.10`.*
 
