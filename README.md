@@ -90,18 +90,18 @@ This project demonstrates the design, deployment, and configuration of an on-pre
 
 ## Creating New Accounts (New Users)
 
-6. Under `Accounts`, right-click -> select `New -> User`. Enter the name (`Jim Watkins`) and User Logon Name (`jWatkins`).
-7. Click **Next**, set a password, and click **Finish**.
-8. Create additional test user as desired.
-9. Open user properties and confirm membership in the `Domain Users` group.
+1. Under `Accounts`, right-click -> select `New -> User`. Enter the name (`Jim Watkins`) and User Logon Name (`jWatkins`).
+2. Click **Next**, set a password, and click **Finish**.
+3. Create additional test user as desired.
+4. Open user properties and confirm membership in the `Domain Users` group.
 
 
 ---
 
 ## Creating New Groups (Departments)
 
-10. Define Departmental Groups: `Finance`, `HR`, `Comm`, `Medical`, and `IT`.
-11. Right-click `Groups` -> select `New -> Group` -> name it `Finance` (repeat for each group).
+1. Define Departmental Groups: `Finance`, `HR`, `Comm`, `Medical`, and `IT`.
+2. Right-click `Groups` -> select `New -> Group` -> name it `Finance` (repeat for each group).
 
 
 ---
@@ -109,9 +109,9 @@ This project demonstrates the design, deployment, and configuration of an on-pre
 ## Joining Domain in Windows 11
 
 1. Open Windows 11 client.
-13. In CMD, execute `ncpa.cpl` (Network Connections shortcut).
-14. Right-click **Ethernet** -> select **Properties** -> select **Internet Protocol Version 4 (TCP/IPv4)**.
-15. Select **Use the following DNS server addresses**, point to the Domain Controller static IP address, and save changes. <img width="565" height="456" alt="image" src="https://github.com/user-attachments/assets/6c0d8989-ebe4-4a2d-acd9-3e6d2a84421f" />
+2. In CMD, execute `ncpa.cpl` (Network Connections shortcut).
+3. Right-click **Ethernet** -> select **Properties** -> select **Internet Protocol Version 4 (TCP/IPv4)**.
+4. Select **Use the following DNS server addresses**, point to the Domain Controller static IP address, and save changes. <img width="565" height="456" alt="image" src="https://github.com/user-attachments/assets/6c0d8989-ebe4-4a2d-acd9-3e6d2a84421f" />
 
 
 
@@ -119,14 +119,14 @@ This project demonstrates the design, deployment, and configuration of an on-pre
 
 ## Windows Pro Activation & Domain Join
 
-16. In the VirtualBox toolbar, navigate to `Devices -> Network` and uncheck both Adapter 1 and Adapter 2.
-17. Open `Settings -> System -> Activation -> Change product key` and enter the generic Windows Pro key: `VK7JG-NPHTM-C97JM-9MPGT-3V66T`.
-18. Reconnect both Network Adapter 1 and Network Adapter 2.
-19. In CMD, execute `sysdm.cpl` (System Properties)
-20. In **System Properties**, click **Change**, select **Domain**, enter `LAB.local`, and authenticate using domain administrator credentials (`Administrator`).
-21. Confirm the "Welcome to the LAB.local domain" message.
-22. Restart the Windows 11 virtual machine.
-23. In Active Directory Users and Computers under **Computers**, verify that the workstation object was successfully added.
+1. In the VirtualBox toolbar, navigate to `Devices -> Network` and uncheck both Adapter 1 and Adapter 2.
+2. Open `Settings -> System -> Activation -> Change product key` and enter the generic Windows Pro key: `VK7JG-NPHTM-C97JM-9MPGT-3V66T`.
+3. Reconnect both Network Adapter 1 and Network Adapter 2.
+4. In CMD, execute `sysdm.cpl` (System Properties)
+5. In **System Properties**, click **Change**, select **Domain**, enter `LAB.local`, and authenticate using domain administrator credentials (`Administrator`).
+6. Confirm the "Welcome to the LAB.local domain" message.
+7. Restart the Windows 11 virtual machine.
+8. In Active Directory Users and Computers under **Computers**, verify that the workstation object was successfully added.
 
 ---
 
